@@ -1,0 +1,14 @@
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/bin/Debug/net9.0/BubbleSort
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/bin/Debug/net9.0/BubbleSort.deps.json
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/bin/Debug/net9.0/BubbleSort.runtimeconfig.json
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/bin/Debug/net9.0/BubbleSort.dll
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/bin/Debug/net9.0/BubbleSort.pdb
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.GeneratedMSBuildEditorConfig.editorconfig
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.AssemblyInfoInputs.cache
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.AssemblyInfo.cs
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.csproj.CoreCompileInputs.cache
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.dll
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/refint/BubbleSort.dll
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.pdb
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/BubbleSort.genruntimeconfig.cache
+/home/bruno/Área de trabalho/UNOESC/ESTRUTURA DE DADOS/BubbleSort/obj/Debug/net9.0/ref/BubbleSort.dll
